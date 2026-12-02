@@ -2,6 +2,12 @@
 
 All notable changes to the Canvas-to-Code plugin are documented here. Follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- **Release workflow.** `.github/workflows/release.yml` tags `v<version>` and publishes a GitHub Release (notes from this file) whenever a version bump in `.claude-plugin/plugin.json` lands on `main`. A manual run with `backfill` releases earlier versions that have no tag (v0.3.0, v0.4.0, v0.5.0).
+
 ## [0.5.0] — 2026-06-06
 
 ### Added
